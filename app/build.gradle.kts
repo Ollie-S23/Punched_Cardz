@@ -41,6 +41,8 @@ dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
+    implementation(libs.ggwave.kmp) // GGWave data-over-sound: handles the speaker and microphone itself
+    implementation(libs.androidx.compose.material.icons.core) // Icons.Filled.*, no longer included with Material 3
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
